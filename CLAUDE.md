@@ -14,8 +14,9 @@ Marcos manda audios de la charla y, a partir de ellos, se va escribiendo el text
 
 ## Cómo se mejoran las transparencias (Marcos, 11/12/2026)
 
-1. Claude hace los cambios en `Xornadas_mejorada.pptx`, en la carpeta de Charly. Ese archivo no está en el repositorio; el original de Marcos no se toca.
-2. Marcos lo sube a su Google Drive con «Gestionar versiones» → «Subir nueva versión», para que el enlace no cambie.
+- **La versión buena es la de Google Drive** (`Xornadas_mejorada.pptx`). Marcos trabaja ahí directamente.
+- Si Marcos pide un cambio a Claude: Marcos la descarga primero a la carpeta de Charly (Archivo → Descargar → PowerPoint), Claude la cambia ahí y Marcos la vuelve a subir a Drive con «Gestionar versiones» → «Subir nueva versión», para que el enlace no cambie.
+- El archivo no está en el repositorio, y el original de Marcos no se toca.
 
 Claude no puede modificar el archivo directamente en Drive: su acceso a Drive solo le deja leer.
 
