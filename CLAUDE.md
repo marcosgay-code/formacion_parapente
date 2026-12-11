@@ -12,6 +12,13 @@ Repositorio **público** `marcosgay-code/formacion_parapente`: material de la ch
 
 Marcos manda audios de la charla y, a partir de ellos, se va escribiendo el texto. Se respeta lo que dice. Si Claude ve un dato dudoso, algo que no se entiende o algo que podría mejorarse, lo pregunta o lo sugiere en el chat; no lo cambia por su cuenta.
 
+## Cómo se mejoran las transparencias (Marcos, 11/12/2026)
+
+1. Claude hace los cambios en `Xornadas_mejorada.pptx`, en la carpeta de Charly. Ese archivo no está en el repositorio; el original de Marcos no se toca.
+2. Marcos lo sube a su Google Drive con «Gestionar versiones» → «Subir nueva versión», para que el enlace no cambie.
+
+Claude no puede modificar el archivo directamente en Drive: su acceso a Drive solo le deja leer.
+
 ## Cómo trabajar con Marcos (común a sus repositorios; viene de docu_app_meteo)
 
 - Español sencillo, sin jerga.
