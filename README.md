@@ -5,7 +5,7 @@ Material de la charla de las **Xornadas formativas para pilotos de parapente** (
 | Archivo | Qué es |
 |---|---|
 | `GUION.md` | Guion para dar la charla (2 h 30): tiempos, mensajes clave y preguntas al público |
-| `Xornadas_Quiroga.pptx` | Las transparencias de la charla (pendiente de subir) |
+| `Xornadas_Quiroga.pdf` | Las transparencias de la charla (197 diapositivas, sin los vídeos) |
 
 ## Temas
 
