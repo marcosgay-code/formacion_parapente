@@ -40,5 +40,4 @@ Marcos manda audios de la charla y, a partir de ellos, se va escribiendo el text
 ## Ficheros
 
 - `README.md`: presentación del repositorio.
-- `GUION.md`: guion de la charla. Es un borrador que hizo Claude el 11/12/2026, antes de estas normas: lleva tiempos, preguntas, notas y correcciones propuestas por Claude.
 - `Xornadas_Quiroga.pdf`: las transparencias (197 diapositivas, sin los vídeos). El .pptx original está en el Google Drive de escuelagaliciaparapente.
